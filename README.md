@@ -1,5 +1,4 @@
 # Hi, I'm Aiden 👋
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF3347&width=600&lines=AI+Engineer+in+Kuala+Lumpur;Building+AI+agents+and+automation;Turning+ideas+into+working+prototypes)
 
 **📍 Kuala Lumpur | 🤖 AI Engineer | 🚀 Building FREESIGHT**
 
