@@ -26,6 +26,12 @@
 - Creating AI agents and automation workflows
 - Turning ideas into working prototypes
 
+
+
+## 🕸️ GitHub Activity
+
+![GitHub Activity](./web-hero.svg)
+
 ## Connect
 
 [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/richaiden08)
