@@ -46,7 +46,8 @@
 
 ## Current Projects
 
-- 🤖 [**Lucia**](https://github.com/estherqines87-pixel/lucia-agent) - Open-source, self-hosted AI staff for companies: seven agents that quote, follow up and report, and ask the boss before anything touches money
+- [![Lucia - open-source AI staff for your company](./lucia-card.svg)](https://github.com/estherqines87-pixel/lucia-agent)
+- 
 - 🎬 [SidelineReel](https://github.com/estherqines87-pixel/sidelinereel-prototype)
 - 📦 [AI Operations Console](https://github.com/estherqines87-pixel/product-demo)
 
