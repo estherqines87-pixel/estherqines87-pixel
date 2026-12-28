@@ -2,7 +2,7 @@
 
 **📍 Kuala Lumpur | 🤖 AI Engineer | 🚀 Building FREESIGHT**
 
-> I build AI tools and automation that solve real problems.
+![AI Engineer - Building AI agents and automation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=E5383B&vCenter=true&width=600&height=50&lines=AI+Engineer;Building+AI+agents+%26+automation;Turning+ideas+into+real+products)
 
 ### AI Models
 
@@ -19,6 +19,7 @@
 ![MCP](https://img.shields.io/badge/MCP-5B2BE0?logo=modelcontextprotocol&logoColor=white)
 ![OpenClaw](https://img.shields.io/badge/🦞_OpenClaw-E5383B)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Embeddings](https://img.shields.io/badge/Embeddings-0F766E)
 ![OCR](https://img.shields.io/badge/OCR-7C3AED)
 
