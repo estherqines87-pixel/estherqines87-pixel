@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 334" width="880" height="334" role="img" aria-label="Lucia: open-source AI staff for your company. Seven agents do the work, you approve the money.">
+<style>
+text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#fff}
+.m{fill:#a9a3bd}
+.b{font-weight:600}
+.c{text-anchor:middle}
+.a{animation:12s cubic-bezier(.2,.8,.2,1) infinite both}
+.s1{animation-name:s1}.s2{animation-name:s2}.s3{animation-name:s3}.s4{animation-name:s4}.s5{animation-name:s5}
+@keyframes s1{0%,2%{opacity:0;transform:translateY(10px)}6%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+@keyframes s2{0%,11%{opacity:0;transform:translateY(10px)}15%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+@keyframes s3{0%,20%{opacity:0;transform:translateY(10px)}24%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+@keyframes s4{0%,38%{opacity:0;transform:translateY(10px)}42%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+@keyframes s5{0%,65%{opacity:0;transform:translateY(10px)}69%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+.bar{transform-box:fill-box;transform-origin:0 50%;animation-name:bar;animation-timing-function:ease-in-out}
+@keyframes bar{0%,24%{transform:scaleX(0)}36%,100%{transform:scaleX(1)}}
+.ask{opacity:0;animation-name:ask}
+@keyframes ask{0%,56%{opacity:1}57.5%,100%{opacity:0}}
+.ok{animation-name:ok}
+@keyframes ok{0%,56%{opacity:0}57.5%,100%{opacity:1}}
+.btn{transform-box:fill-box;transform-origin:50% 50%;animation-name:press}
+@keyframes press{0%,54%,59%,100%{transform:none}56%{transform:scale(.93)}}
+.cur{opacity:0;animation-name:cur;animation-timing-function:ease-in-out}
+@keyframes cur{0%,43%{opacity:0;transform:translate(-70px,56px)}46%{opacity:1;transform:translate(-70px,56px)}53%,60%{opacity:1;transform:none}64%,100%{opacity:0;transform:translate(14px,20px)}}
+.nova{opacity:0;animation-name:nova}
+@keyframes nova{0%,11%{opacity:0}14%,20%{opacity:1}23%,100%{opacity:0}}
+.aria{animation-name:aria}
+@keyframes aria{0%,20%{opacity:0}23%,38%{opacity:1}41%,65%{opacity:0}68%,95%{opacity:1}99%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.a{animation:none}}
+</style>
+<clipPath id="r"><rect width="880" height="334" rx="16"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="880" height="334" fill="#0e0c14"/>
+
+<rect x="44" y="40" width="48" height="48" rx="11" fill="#6d28d9"/>
+<path d="M63.500 54.500V73.500H74" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="106" y="75" font-size="32" font-weight="700">Lucia</text>
+<text x="44" y="134" font-size="23" class="b">Open-source AI staff</text>
+<text x="44" y="163" font-size="23" class="b">for your company</text>
+<text x="44" y="196" font-size="15" class="m">Seven agents do the work. You approve the money.</text>
+
+<g fill="#231d33"><circle cx="60" cy="245" r="16"/><circle cx="111" cy="245" r="16"/><circle cx="162" cy="245" r="16"/><circle cx="213" cy="245" r="16"/><circle cx="264" cy="245" r="16"/><circle cx="315" cy="245" r="16"/><circle cx="366" cy="245" r="16"/></g>
+<circle class="a nova" cx="60" cy="245" r="16" fill="#6d28d9"/>
+<circle class="a aria" cx="111" cy="245" r="16" fill="#6d28d9"/>
+<g class="c b" font-size="13"><text x="60" y="249.500">N</text><text x="111" y="249.500">A</text><text x="162" y="249.500">I</text><text x="213" y="249.500">A</text><text x="264" y="249.500">A</text><text x="315" y="249.500">E</text><text x="366" y="249.500">A</text></g>
+<g class="c" font-size="12"><text class="m" x="60" y="280">Nova</text><text class="m" x="111" y="280">Aria</text><text class="m" x="162" y="280">Iris</text><text class="m" x="213" y="280">Atlas</text><text class="m" x="264" y="280">Ann</text><text class="m" x="315" y="280">Esther</text><text class="m" x="366" y="280">Argus</text></g>
+
+<rect x="446" y="28" width="406" height="278" rx="14" fill="#17141f"/>
+
+<g class="a s1"><rect x="622" y="46" width="212" height="38" rx="12" fill="#6d28d9"/><text class="c" x="728" y="70" font-size="14.500">Quote 200 units for Acme</text></g>
+
+<g class="a s2"><circle cx="478" cy="114" r="13" fill="#2d2540"/><text class="c b" x="478" y="118.500" font-size="12">N</text><text x="502" y="119" font-size="14.500"><tspan class="b">Nova</tspan><tspan class="m" dx="8">gave this to Aria</tspan></text></g>
+
+<g class="a s3"><circle cx="478" cy="152" r="13" fill="#2d2540"/><text class="c b" x="478" y="156.500" font-size="12">A</text><text x="502" y="157" font-size="14.500"><tspan class="b">Aria</tspan><tspan class="m" dx="8">drafts the quote</tspan></text><rect x="694" y="149" width="140" height="6" rx="3" fill="#2d2540"/><rect class="a bar" x="694" y="149" width="140" height="6" rx="3" fill="#9b6bff"/></g>
+
+<g class="a s4"><rect x="464" y="180" width="370" height="64" rx="12" fill="#231d33"/><text class="b" x="482" y="207" font-size="15">15% discount</text><text class="m" x="482" y="228" font-size="13.500">Over the limit, so it asks you first</text>
+<g class="a btn"><g class="a ask"><rect x="726" y="196" width="94" height="32" rx="9" fill="#ff5a24"/><text class="c b" x="773" y="217" font-size="14">Approve</text></g><g class="a ok"><rect x="726" y="196" width="94" height="32" rx="9" fill="#fff"/><text class="c b" x="773" y="217" font-size="14" style="fill:#17141f">Approved</text></g></g></g>
+
+<g class="a s5"><circle cx="478" cy="275" r="13" fill="#6d28d9"/><path d="M472 275.500L476.500 280L484.500 271" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><text x="502" y="280" font-size="14.500"><tspan class="b">Aria</tspan><tspan class="m" dx="8">sent the approved quote</tspan></text></g>
+
+<path class="a cur" d="M790 216V236L795 231.500L798.500 239L802 237.400L798.600 230.200H805Z" fill="#fff" stroke="#0e0c14" stroke-width="1.200"/>
+</g>
+</svg>
