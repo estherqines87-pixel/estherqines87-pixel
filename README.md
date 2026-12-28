@@ -43,8 +43,8 @@
 
 ## Current Projects
 
-- 🎬 [SidelineReel](https://github.com/estherqines87-pixel/sidelinereel-prototype) - SidelineReel prototype
-- 📦 [product-demo](https://github.com/estherqines87-pixel/product-demo) - Product demo video
+- 🎬 [SidelineReel](https://github.com/estherqines87-pixel/sidelinereel-prototype)
+- 📦 [AI Operations Console](https://github.com/estherqines87-pixel/product-demo)
 
 ## What I'm Doing
 
